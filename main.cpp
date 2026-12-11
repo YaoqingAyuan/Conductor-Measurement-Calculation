@@ -7,6 +7,7 @@
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
+    //推送注释，测试推送功能是否正常
 
     QTranslator translator;
     const QStringList uiLanguages = QLocale::system().uiLanguages();
